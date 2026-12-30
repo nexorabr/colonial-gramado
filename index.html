@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Confeitaria Colonial | Gramado</title>
+<meta name="description" content="Tortas, bolos e docinhos da Confeitaria Colonial, em Gramado. Peça pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Infant:ital,wght@0,500;0,700;1,500;1,700&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--gr:#1d2124;--gr2:#2a2f33;--tj:#a8452a;--tjd:#8f3a22;--cr:#f5ebdb;--cr2:#ebdcc4;--mo:#c4283c;--ou:#d4ac55;--tx:#2b2420}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth}
+body{font:400 17px/1.55 'Hanken Grotesk',system-ui,sans-serif;background:var(--cr);color:var(--tx);padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:'Cormorant Infant',Georgia,serif;font-weight:700;line-height:1.02;letter-spacing:-.01em}
+.w{width:min(1120px,100% - 40px);margin-inline:auto}
+.rot{font:700 12px/1 'Hanken Grotesk';letter-spacing:.2em;text-transform:uppercase;color:var(--tjd);display:block;margin-bottom:14px}
+.esc .rot{color:var(--ou)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;font:700 16px 'Hanken Grotesk';text-decoration:none;background:var(--mo);color:#fff;border-radius:3px;border:2px solid var(--mo)}
+.btn.v{background:transparent;color:var(--cr);border-color:var(--cr)}
+.btn.l{background:var(--gr);border-color:var(--gr);color:var(--cr)}
+/* barra */
+.bar{background:var(--gr);color:var(--cr);position:sticky;top:0;z-index:20}
+.bar .w{display:flex;justify-content:space-between;align-items:center;min-height:60px;gap:12px}
+.bar b{font:700 24px 'Cormorant Infant';letter-spacing:.04em;text-transform:uppercase}
+.bar b small{font:500 11px 'Hanken Grotesk';letter-spacing:.2em;display:block;color:var(--ou);margin-top:2px}
+.bar .btn{min-height:42px;padding:0 18px;font-size:14px}
+/* topo */
+.topo{background:var(--gr);color:var(--cr)}
+.topo .f{aspect-ratio:4/4.6;overflow:hidden}
+.topo .f img{width:100%;height:100%;object-fit:cover}
+.topo .t{padding:36px 20px 56px}
+.topo h1{font-size:clamp(46px,13vw,76px);margin-bottom:18px}
+.topo h1 em{color:var(--ou);font-style:italic}
+.topo p{font-size:18px;max-width:30em;opacity:.92;margin-bottom:26px}
+.topo .bt{display:flex;gap:12px;flex-wrap:wrap}
+/* tarja tijolo */
+.tijolo{background-color:var(--tj);background-image:linear-gradient(rgba(0,0,0,.0),rgba(0,0,0,.0)),repeating-linear-gradient(0deg,transparent 0 31px,rgba(245,235,219,.22) 31px 33px),repeating-linear-gradient(90deg,transparent 0 78px,rgba(245,235,219,.16) 78px 80px);color:var(--cr)}
+.nota{padding:30px 0;text-align:center}
+.nota .w{display:grid;gap:4px}
+.nota strong{font:700 54px/1 'Cormorant Infant'}
+.nota span{font-size:15px;letter-spacing:.04em}
+/* vitrine */
+section.s{padding:72px 0}
+.s h2{font-size:clamp(38px,9vw,60px);margin-bottom:12px}
+.s .sub{max-width:34em;margin-bottom:36px;font-size:18px}
+.vit{display:grid;gap:28px}
+.it{background:#fffaf0;border:1px solid var(--cr2);display:grid;grid-template-columns:minmax(0,1fr)}
+.it .pic{aspect-ratio:1/1.05;overflow:hidden}
+.it .pic img{width:100%;height:100%;object-fit:cover}
+.it .c{padding:22px 22px 26px;display:grid;gap:10px;align-content:start;min-width:0}
+.it h3{font-size:32px}
+.it p{font-size:16px}
+.it .btn{margin-top:6px;width:100%}
+.it .n{font:700 12px 'Hanken Grotesk';letter-spacing:.18em;color:var(--tjd)}
+/* frase */
+.frase{padding:80px 0;text-align:center}
+.frase p{font:italic 500 clamp(32px,8vw,56px)/1.12 'Cormorant Infant',serif;max-width:17em;margin:0 auto}
+.frase small{display:block;margin-top:22px;font:700 12px 'Hanken Grotesk';letter-spacing:.2em;text-transform:uppercase;color:var(--ou)}
+/* ocasiões */
+.oc{display:grid;gap:0;border-top:1px solid var(--tx)}
+.oc div{padding:24px 0;border-bottom:1px solid var(--tx);display:grid;gap:6px}
+.oc h3{font-size:34px}
+/* casa */
+.casa{background:var(--gr);color:var(--cr)}
+.casa .g{display:grid;gap:30px}
+.casa .pic{aspect-ratio:4/3.4;overflow:hidden}
+.casa .pic img{width:100%;height:100%;object-fit:cover}
+.casa p{margin-bottom:14px;max-width:34em}
+.casa address{font-style:normal;border-left:3px solid var(--ou);padding-left:16px;margin:22px 0}
+/* galeria */
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gal .pic{aspect-ratio:1/1.1;overflow:hidden}
+.gal .pic img{width:100%;height:100%;object-fit:cover}
+.gal>div:nth-child(1){grid-column:1/-1}
+.gal>div:nth-child(1) .pic{aspect-ratio:16/11}
+/* depoimentos */
+.dp{display:grid;gap:22px}
+.dp figure{background:var(--cr);color:var(--tx);padding:28px 24px;border-top:5px solid var(--ou)}
+.dp blockquote{font:italic 500 23px/1.3 'Cormorant Infant',serif;margin-bottom:16px}
+.dp figcaption{font-size:14px;font-weight:700}
+.dp figcaption i{font-style:normal;color:var(--tjd);margin-right:8px;letter-spacing:.1em}
+/* pedido */
+.pd{background:var(--cr2)}
+[data-pedido]{background:#fffaf0;border:1px solid #d9c6a4;padding:26px 22px;display:grid;gap:16px;max-width:640px}
+[data-pedido] fieldset{border:0;padding:0;display:grid;gap:10px}
+[data-pedido] legend{font:700 26px 'Cormorant Infant';margin-bottom:10px}
+[data-pedido] label:has(input[type=checkbox]){border:2px solid #d9c6a4;padding:10px 16px;background:var(--cr)}
+[data-pedido] label:has(input[type=checkbox]:checked){background:var(--gr);border-color:var(--gr);color:var(--cr)}
+[data-pedido] label:has(:focus-visible){outline:3px solid var(--mo);outline-offset:2px}
+[data-pedido] input[type=text]{border:2px solid #d9c6a4;padding:10px 14px;background:#fff;color:var(--tx);font-family:inherit}
+[data-pedido] [data-msg]{font-size:15px;background:var(--cr);padding:12px 14px;border-left:3px solid var(--mo)}
+[data-pedido] .btn{width:100%}
+/* dúvidas */
+details{border-bottom:1px solid var(--tx);padding:6px 0}
+summary{font:700 22px 'Cormorant Infant',serif}
+details p{padding:2px 0 18px;max-width:38em}
+/* horário */
+.hr{display:grid;gap:0;max-width:520px;margin-bottom:28px}
+.hr div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid rgba(245,235,219,.3)}
+.hr div:last-child{border:0}
+footer{background:var(--gr);color:var(--cr);padding:36px 0 110px;font-size:14px;text-align:center}
+.fx{position:fixed;left:16px;right:16px;bottom:16px;z-index:30;transform:translateY(170%);transition:transform .3s}
+.fx.on{transform:none}
+.fx .btn{width:100%;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+@media(min-width:900px){
+ .topo .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:640px}
+ .topo .f{aspect-ratio:auto;order:2}
+ .topo .t{padding:70px 40px 70px max(20px,calc((100vw - 1120px)/2));align-self:center}
+ .vit{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .vit .it:last-child{grid-column:1/-1;grid-template-columns:1fr 1fr}
+ .vit .it:last-child .pic{aspect-ratio:auto}
+ .oc{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px}
+ .casa .g{grid-template-columns:1fr 1fr;align-items:center;gap:64px}
+ .gal{grid-template-columns:repeat(3,1fr)}
+ .gal>div:nth-child(1){grid-column:span 2}
+ .dp{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .fx{display:none}
+}
+</style></head><body>
+<header class="bar"><div class="w"><b>Colonial<small>CONFEITARIA · GRAMADO</small></b>
+<a class="btn" data-btn data-botao-topo href="https://wa.me/5554991035525?text=Oi%2C%20Colonial!%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir</a></div></header>
+
+<section class="topo esc"><div class="g">
+<div class="f"><img src="img/hero.jpg" alt="Bolo de chocolate com morangos da Colonial" width="1200" height="1431"></div>
+<div class="t"><div class="tw">
+<span class="rot" data-abre="0">Confeitaria em Gramado</span>
+<h1 data-abre="1">Torta de <em>festa</em>, mesa de sobremesa.</h1>
+<p data-abre="2">Bolos, tortas e docinhos para o aniversário, o encontro com amigos ou a quarta-feira que pede doce.</p>
+<div class="bt" data-cta-topo data-abre="3"><a class="btn" data-btn href="https://wa.me/5554991035525?text=Oi%2C%20Colonial!%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a><a class="btn v" data-btn href="#vitrine">Ver a vitrine</a></div>
+</div></div></div></section>
+
+<section class="tijolo nota"><div class="w"><strong>4,7 ★</strong><span>nota no Google, com 145 avaliações</span></div></section>
+
+<section class="s" id="vitrine"><div class="w">
+<span class="rot">A vitrine</span><h2>Cinco para começar a escolher</h2>
+<p class="sub">Escolha uma e chame no WhatsApp para saber valores e encomendar.</p>
+<div class="vit">
+<article class="it" data-entra="foto"><div class="pic"><img src="img/limao.jpg" alt="Torta de limão com merengue maçaricado" width="1200" height="1000" loading="lazy"></div><div class="c"><span class="n">01</span><h3>Torta de limão com merengue</h3><p>Base crocante, recheio cremoso e merengue dourado no maçarico. Para o fim de almoço de domingo.</p><a class="btn l" data-btn href="https://wa.me/5554991035525?text=Oi%2C%20Colonial!%20Vim%20pelo%20site%20e%20quero%20a%20torta%20de%20lim%C3%A3o%20com%20merengue." target="_blank" rel="noopener">Quero esta</a></div></article>
+<article class="it" data-entra="foto"><div class="pic"><img src="img/coco.jpg" alt="Bolo branco com coco ralado" width="1200" height="1000" loading="lazy"></div><div class="c"><span class="n">02</span><h3>Bolo branco com coco</h3><p>Cobertura macia e coco ralado por toda a volta. Bolo de aniversário daqueles que a mesa pede.</p><a class="btn l" data-btn href="https://wa.me/5554991035525?text=Oi%2C%20Colonial!%20Vim%20pelo%20site%20e%20quero%20o%20bolo%20branco%20com%20coco." target="_blank" rel="noopener">Quero este</a></div></article>
+<article class="it" data-entra="foto"><div class="pic"><img src="img/choc.jpg" alt="Bolo de chocolate com morangos" width="1200" height="800" loading="lazy"></div><div class="c"><span class="n">03</span><h3>Bolo de chocolate com morangos</h3><p>Chocolate por fora, morango fresco para enfeitar. Para comemorar sem pedir licença.</p><a class="btn l" data-btn href="https://wa.me/5554991035525?text=Oi%2C%20Colonial!%20Vim%20pelo%20site%20e%20quero%20o%20bolo%20de%20chocolate%20com%20morangos." target="_blank" rel="noopener">Quero este</a></div></article>
+<article class="it" data-entra="foto"><div class="pic"><img src="img/morango.jpg" alt="Torta cremosa com morangos e fita vermelha" width="1200" height="1000" loading="lazy"></div><div class="c"><span class="n">04</span><h3>Torta cremosa com morangos</h3><p>Chantilly, morangos e laço vermelho: já chega com cara de presente.</p><a class="btn l" data-btn href="https://wa.me/5554991035525?text=Oi%2C%20Colonial!%20Vim%20pelo%20site%20e%20quero%20a%20torta%20cremosa%20com%20morangos." target="_blank" rel="noopener">Quero esta</a></div></article>
+<article class="it" data-entra="foto"><div class="pic"><img src="img/brig.jpg" alt="Brigadeiros em forminhas brancas" width="1200" height="1500" loading="lazy" style="object-position:center 60%"></div><div class="c"><span class="n">05</span><h3>Brigadeiros</h3><p>Docinhos de festa, enrolados no granulado. Uma cliente conta que pediu docinhos e salgadinhos para o aniversário e aprovou.</p><a class="btn l" data-btn href="https://wa.me/5554991035525?text=Oi%2C%20Colonial!%20Vim%20pelo%20site%20e%20quero%20brigadeiros." target="_blank" rel="noopener">Quero estes</a></div></article>
+</div></div></section>
+
+<section class="tijolo frase esc"><div class="w"><p data-palavras>Quando o assunto é comemorar, a gente começa pela sobremesa.</p><small>Confeitaria Colonial · Gramado</small></div></section>
+
+<section class="s"><div class="w">
+<span class="rot">Para quando</span><h2>Ocasiões que pedem doce</h2>
+<p class="sub">O que os clientes contam nas avaliações do Google.</p>
+<div class="oc">
+<div><h3>Aniversário</h3><p>Bolo, docinhos e salgadinhos para a mesa da festa.</p></div>
+<div><h3>Evento da escola</h3><p>Salgadinhos pedidos em cima da hora para uma festa no colégio.</p></div>
+<div><h3>Encontro com amigos</h3><p>Compre, leve para casa ou para o local da festa.</p></div>
+<div><h3>Sobremesa de fim de semana</h3><p>Uma torta inteira para dividir depois do almoço.</p></div>
+</div></div></section>
+
+<section class="s casa esc"><div class="w"><div class="g">
+<div data-entra="foto"><div class="pic"><img src="img/fatia.jpg" alt="Torta de limão cortada, com uma fatia à frente" width="1200" height="1000" loading="lazy"></div></div>
+<div><span class="rot">A casa</span><h2>Vem tomar um café com a gente</h2>
+<p>A Confeitaria Colonial fica em Gramado, na R. Paraná. É só passar para escolher a sobremesa, ou chamar no WhatsApp para encomendar.</p>
+<address>R. Paraná, 24<br>C A I C, Gramado - RS<br>CEP 95670-000</address>
+<a class="btn" data-btn href="https://maps.google.com/?cid=1610911665503663987" target="_blank" rel="noopener">Ver no mapa</a></div>
+</div></div></section>
+
+<section class="s"><div class="w">
+<span class="rot">Galeria</span><h2>Do balcão para a mesa</h2><p class="sub">Alguns detalhes do que sai da cozinha.</p>
+<div class="gal">
+<div data-entra="foto"><div class="pic"><img src="img/g-merengue.jpg" alt="Merengue dourado da torta de limão" width="1200" height="640" loading="lazy"></div></div>
+<div data-entra="foto"><div class="pic"><img src="img/g-coco.jpg" alt="Topo do bolo de coco com abacaxi e cereja" width="1200" height="400" loading="lazy"></div></div>
+<div data-entra="foto"><div class="pic"><img src="img/g-morango.jpg" alt="Morangos e chantilly da torta" width="1200" height="500" loading="lazy"></div></div>
+<div data-entra="foto"><div class="pic"><img src="img/g-brig.jpg" alt="Brigadeiros de perto" width="1200" height="700" loading="lazy"></div></div>
+<div data-entra="foto"><div class="pic"><img src="img/g-fatia.jpg" alt="Fatia de torta de limão" width="1200" height="900" loading="lazy"></div></div>
+</div></div></section>
+
+<section class="s tijolo esc"><div class="w">
+<span class="rot">Quem já provou</span><h2>Quem deu 5 estrelas</h2><p class="sub" style="margin-top:12px">Avaliações reais, no Google.</p>
+<div class="dp">
+<figure><blockquote>“Pedi uns salgadinhos em cima da hora para um evento no colégio do meu filho, fui muito bem atendida e fiquei surpresa com a qualidade dos salgadinhos,  sequinhos e muito bem recheados. MARAVILHOSOS!!!”</blockquote><figcaption><i>★★★★★</i>Roberta G. no Google</figcaption></figure>
+<figure><blockquote>“Encomendei para meu aniversário e estava ótimo!! O rocambole muito saboroso, os docinhos e salgadinhos deliciosos também! Minha experiência é somente entrega, ainda não conheço o local.”</blockquote><figcaption><i>★★★★★</i>Juliana S. no Google</figcaption></figure>
+</div></div></section>
+
+<section class="s pd" id="pedido"><div class="w">
+<span class="rot">Pedido</span><h2>Monte o seu pedido</h2><p class="sub">Marque o que quer e a mensagem sai pronta no WhatsApp.</p>
+<form data-pedido="5554991035525" data-oi="Oi, Colonial! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="Quais os valores e como combinamos?">
+<fieldset><legend>O que vai para a mesa?</legend>
+<label><input type="checkbox" value="torta de limão com merengue">Torta de limão com merengue</label>
+<label><input type="checkbox" value="bolo branco com coco" checked>Bolo branco com coco</label>
+<label><input type="checkbox" value="bolo de chocolate com morangos">Bolo de chocolate com morangos</label>
+<label><input type="checkbox" value="torta cremosa com morangos">Torta cremosa com morangos</label>
+<label><input type="checkbox" value="brigadeiros">Brigadeiros</label>
+<label><input type="checkbox" value="salgadinhos">Salgadinhos</label>
+</fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Colonial! Vim pelo site e quero fazer um pedido.</p>
+<a class="btn" data-btn data-envia href="https://wa.me/5554991035525" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+</form></div></section>
+
+<section class="s"><div class="w">
+<span class="rot">Dúvidas</span><h2>Antes de pedir</h2><div style="margin-top:28px">
+<details><summary>Como faço o pedido?</summary><p>Monte a lista aqui no site e envie pelo WhatsApp (54) 99103-5525. A equipe responde com os detalhes.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores passam pelo WhatsApp, de acordo com o que você escolher.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Posso encomendar para uma festa?</summary><p>Clientes contam que encomendaram bolo, docinhos e salgadinhos para aniversários e eventos. Chame no WhatsApp com a data e o número de pessoas.</p></details>
+<details><summary>Posso ir até aí?</summary><p>Pode. Fica na R. Paraná, 24, em Gramado. Horários logo abaixo.</p></details>
+</div></div></section>
+
+<section class="s casa esc" id="horario"><div class="w">
+<span class="rot">Horário e endereço</span><h2 style="margin-bottom:28px">Abertos todos os dias</h2>
+<div class="hr">
+<div><span>Segunda a sábado</span><b>08:00 às 18:00</b></div>
+<div><span>Domingo</span><b>10:00 às 15:00</b></div>
+</div>
+<address style="font-style:normal;margin-bottom:24px">R. Paraná, 24 · C A I C · Gramado - RS<br>WhatsApp (54) 99103-5525</address>
+<a class="btn" data-btn href="https://wa.me/5554991035525?text=Oi%2C%20Colonial!%20Vim%20pelo%20site." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+</div></section>
+
+<footer><div class="w">Confeitaria Colonial · R. Paraná, 24 · Gramado - RS</div></footer>
+<div class="fx" id="fx"><a class="btn" data-btn href="https://wa.me/5554991035525?text=Oi%2C%20Colonial!%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
+<script>var fx=document.getElementById('fx');function f(){fx.classList.toggle('on',scrollY>700)}addEventListener('scroll',f,{passive:true});f()</script>
+<script src="kit.js" defer></script>
+</body></html>
